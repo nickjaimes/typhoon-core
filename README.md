@@ -21,3 +21,13 @@ from typhoon_core import TyphoonCore
 # Solve complex problems with nature-inspired optimization
 typhoon = TyphoonCore()
 solution = typhoon.form_typhoon(problem_space)
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `typhoon_core/__init__.py`
+2. `typhoon_core/core/__init__.py`
+3. `typhoon_core/core/engine.py`
+4. `setup.py`
+5. `requirements.txt`
